@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Minimalny dark dialog -->
+    <style name="AlertDialogTheme" parent="ThemeOverlay.Material3.Dark">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Opcjonalny wspólny styl inputów -->
+    <style name="AppInput">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:backgroundTint">@color/blue_primary</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Opcjonalny wspólny styl buttonów -->
+    <style name="AppButtonBlue">
+        <item name="android:backgroundTint">@color/blue_primary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <style name="AppButtonAmber">
+        <item name="android:backgroundTint">@color/amber_money</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+</resources>

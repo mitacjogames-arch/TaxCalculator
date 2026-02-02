@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <Spinner
+            android:id="@+id/spinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- DODAJ TRANSAKCJĘ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DODAJ TRANSAKCJĘ"
+            android:textColor="@color/text_secondary"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editProfit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Profit (USD)"
+            android:inputType="numberDecimal"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:background="@color/bg_surface"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/editLoss"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Loss (USD)"
+            android:inputType="numberDecimal"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:background="@color/bg_surface"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/buttonAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DODAJ"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/blue_primary"
+            android:textColor="@color/text_primary"/>
+
+        <!-- HISTORIA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HISTORIA"
+            android:textColor="@color/text_secondary"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"/>
+
+        <ListView
+            android:id="@+id/listViewHistory"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:divider="@color/outline"
+            android:dividerHeight="1dp"/>
+        <Spinner
+            android:id="@+id/spinnerFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <ListView
+            android:id="@+id/listView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:divider="@color/outline"
+            android:dividerHeight="1dp"/>
+
+        <Button
+            android:id="@+id/buttonDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 DASHBOARD"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/blue_primary"
+            android:textColor="@color/text_primary"/>
+
+        <Button
+            android:id="@+id/buttonCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OBLICZ PODATEK"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/amber_money"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+</ScrollView>

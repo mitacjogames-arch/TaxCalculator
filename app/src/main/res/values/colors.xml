@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BACKGROUNDS -->
+    <color name="bg_dark">#0E1624</color>
+    <color name="bg_surface">#121E2E</color>
+    <color name="bg_card">#16263A</color>
+
+    <!-- PRIMARY / ACCENT -->
+    <color name="primary">#4FC3F7</color>
+    <color name="primary_dark">#039BE5</color>
+    <color name="accent">#FFB300</color>
+
+    <!-- 🔁 ALIASY (STARE NAZWY – ŻEBY BUILD NIE PADAŁ) -->
+    <color name="blue_primary">@color/primary</color>
+    <color name="amber_money">@color/accent</color>
+    <color name="red_loss">@color/loss_color</color>
+
+    <!-- TEXT -->
+    <color name="text_primary">#EAF2FF</color>
+    <color name="text_secondary">#9FB3C8</color>
+    <color name="text_muted">#6F8296</color>
+
+    <!-- TRANSACTIONS -->
+    <color name="profit_color">#4DD0E1</color>
+    <color name="loss_color">#FF8A65</color>
+
+    <!-- UI -->
+    <color name="outline">#22344A</color>
+
+</resources>
